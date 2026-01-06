@@ -1,0 +1,135 @@
+body {
+    background: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Profile Header */
+.profile-header {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.profile-header-cover {
+    height: 200px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.profile-header-content {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    margin-top: -80px;
+}
+
+/* Profile Image */
+.profile-header-img img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    background: #fff;
+}
+
+/* Profile Info */
+.profile-header-info {
+    margin-left: 20px;
+}
+
+.profile-header-info h4 {
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.profile-header-info p {
+    color: #6c757d;
+    margin-bottom: 10px;
+}
+
+/* Tabs */
+.profile-header-tab {
+    padding: 0 20px;
+    background: #fff;
+}
+
+.profile-header-tab .nav-link {
+    color: #555;
+    font-weight: 600;
+}
+
+.profile-header-tab .nav-link.active {
+    color: #667eea;
+    border-bottom: 3px solid #667eea;
+}
+
+/* Tables */
+.table-profile {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    margin-bottom: 25px;
+}
+
+.table-profile thead th {
+    background: #667eea;
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.table-profile td {
+    padding: 15px;
+    vertical-align: top;
+}
+
+.table-profile .field {
+    width: 30%;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Right Info Card */
+.profile-info-list {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    list-style: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.profile-info-list li {
+    margin-bottom: 15px;
+}
+
+.profile-info-list .title {
+    font-weight: 700;
+    font-size: 16px;
+    color: #667eea;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.profile-info-list .field {
+    font-weight: 600;
+    color: #444;
+}
+
+.profile-info-list .value {
+    color: #6c757d;
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    border-radius: 20px;
+    padding: 6px 18px;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
