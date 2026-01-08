@@ -33,4 +33,5 @@ class SpinWheelController extends Controller
     public function contact(){
         return view('contact');
     }
+   
 }
